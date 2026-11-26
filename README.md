@@ -32,6 +32,8 @@
 
 > 通过本机调试接口挂载在 Antigravity 2.0 内部，只读解析本地 SQLite 和 JSONL 会话记录，不修改客户端安装文件，也不打开外部网页。
 
+> **个人 Fork 说明**：本仓库基于 [WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools)（MIT License）修改，新增每轮已完成回复底栏的当轮模型、缓存命中率与输入/输出 Token 展示（支持设置页开关与悬停明细），保留原项目全部版权与许可证声明。
+
 ---
 
 ## 界面预览
